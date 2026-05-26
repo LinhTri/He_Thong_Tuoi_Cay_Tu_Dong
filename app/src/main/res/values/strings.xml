@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Bộ điều khiển Tưới cây</string>
+    <string name="dashboard_title">Bảng điều khiển Tưới cây</string>
+
+    <string name="temperature">Nhiệt độ</string>
+    <string name="temperature_format">%.1f°C</string>
+    <string name="temperature_default">--°C</string>
+
+    <string name="air_humidity">Độ ẩm không khí</string>
+    <string name="air_humidity_format">%.1f%%</string>
+    <string name="air_humidity_default">--%</string>
+
+    <string name="soil_moisture">Độ ẩm đất</string>
+    <string name="soil_moisture_format">%1$d%%</string>
+    <string name="soil_moisture_default">--%</string>
+
+    <string name="pump">Máy bơm</string>
+    <string name="switch_off">TẮT</string>
+    <string name="switch_on">BẬT</string>
+    <string name="pump_turned_on">Đã bật máy bơm</string>
+    <string name="pump_turned_off">Đã tắt máy bơm</string>
+    <string name="pump_status_running">Trạng thái máy bơm: Đang chạy</string>
+    <string name="pump_status_off">Trạng thái máy bơm: Đã tắt</string>
+    <string name="pump_status_unknown">Trạng thái: Chưa rõ</string>
+    <string name="pump_status_label">Trạng thái máy bơm</string>
+    <string name="status_updating">Đang cập nhật...</string>
+    <string name="mode_auto">Chế độ Tự động (AUTO)</string>
+    <string name="mode_manual">Bật/Tắt (ON/OFF)</string>
+    <string name="action_on">Bật (ON)</string>
+    <string name="action_off">Tắt (OFF)</string>
+    <string name="view_detail">Chi tiết</string>
+    <string name="chart_history">Biểu đồ lịch sử</string>
+    <string name="time_1h">1 Giờ</string>
+    <string name="time_24h">24 Giờ</string>
+    <string name="stat_max">Max: %s</string>
+    <string name="stat_min">Min: %s</string>
+    <string name="stat_avg">TB: %s</string>
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline</string>
+    <string name="control_panel_label">Bảng điều khiển</string>
+
+    <string name="activity_stats_label">Thống kê hoạt động (24h)</string>
+    <string-array name="time_filter_options">
+        <item>5 phút</item>
+        <item>15 phút</item>
+        <item>30 phút</item>
+        <item>1 giờ</item>
+        <item>12 giờ</item>
+        <item>1 ngày</item>
+        <item>7 ngày</item>
+    </string-array>
+
+</resources>
